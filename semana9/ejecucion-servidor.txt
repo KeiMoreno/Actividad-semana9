@@ -1,0 +1,10 @@
+Qué ocurre cuando ejecutas node server.js?
+Al ejecutar node server.js, se activa es servidor del archivo 
+Qué mensaje aparece en la terminal?
+En la terminal aparece: Servicio ejecutandose en puerto 3000.
+Qué sucede cuando visitas la ruta /estado?
+Cuando visito esa ruta me aparece:
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}

@@ -1,0 +1,24 @@
+Sistema operativo
+El sistema operativo es la base sobre la que corre todo. Es el encargado de manejar la memoria, 
+el procesador y la red, y gracias a él, el servidor puede abrir un puerto y atender solicitudes. 
+Sin el sistema operativo, Node.js no tendría cómo comunicarse con el hardware.
+
+Node.js
+Es el motor que interpreta un archivo server.js. Es el entorno que convierte un código JavaScript 
+en acciones reales, y me da las herramientas para levantar un servidor, manejar peticiones y responder 
+de forma rápida y eficiente.
+
+Aplicación server.js
+El archivo server.js es básicamente un guion. Allí se escriben las rutas, las respuestas y la lógica 
+que quiero que tenga mi servidor. Cuando lo ejecuto, Node.js sigue esas instrucciones y el servidor 
+empieza a funcionar tal como lo diseñé.
+
+Puerto
+Es el canal por donde se comunican con el servidor. Si yo decido usar el 3000, cada vez que alguien entra 
+a http://localhost:3000, el sistema operativo redirige esa petición a mi aplicación, y así puedo responder 
+lo que programé.
+
+Logs
+son los mensajes de control. se usan para saber qué está pasando dentro del servidor: si arrancó bien, si 
+alguien hizo una petición o si ocurrió un error. Son formas de monitorear y tener claro que todo funciona 
+como se espera.

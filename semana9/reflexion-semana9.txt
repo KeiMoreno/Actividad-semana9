@@ -1,0 +1,9 @@
+¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen de manera 
+estable y segura en un servidor?
+considero que es importante porque de ello depende la continuidad de los procesos participativos, 
+la protección de la información y la confianza de los usuarios. Un servidor estable garantiza que 
+las herramientas estén disponibles en todo momento, evitando interrupciones que puedan afectar la 
+comunicación, la toma de decisiones o la ejecución de proyectos colectivos. Al mismo tiempo, la 
+seguridad del servidor protege los datos personales y comunitarios frente a ataques externos, 
+suplantaciones o pérdidas de información, lo que fortalece la credibilidad de la plataforma y motiva 
+a los participantes a involucrarse sin temor.
